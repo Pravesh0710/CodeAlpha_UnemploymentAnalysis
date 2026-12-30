@@ -6,7 +6,7 @@ This project analyzes unemployment rate data using Python to explore unemploymen
 ## Objectives
 - Analyze unemployment rates across different regions.
 - Clean and preprocess the dataset.
-- Perform Exploratory Data Analysis (EDA).
+- Perform Exploratory Data Analysis (EDA). 
 - Visualize unemployment trends over time.
 - Investigate the impact of COVID-19 on unemployment.
 - Identify monthly patterns and possible seasonal trends.
